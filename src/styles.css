@@ -1,0 +1,8 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Delius&family=Felipa&family=Fleur+De+Leah&family=Google+Sans+Flex:opsz,wght@6..144,600&family=Instrument+Serif:ital@0;1&family=Lavishly+Yours&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Updock&display=swap');
+
+
+body{
+    background: linear-gradient(to bottom, #000428, #004e92);
+    font-family: "Nunito Sans", sans-serif;
+}

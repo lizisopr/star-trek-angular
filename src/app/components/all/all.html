@@ -1,0 +1,31 @@
+<div class="container" *ngIf="characters$ | async as characters; else loading">
+    <div class="character-grid">
+        <div class="card" *ngFor="let character of characters">
+            <div class="image-wrapper">
+                <img [src]="character.image">
+            </div>
+            <div class="card-content">
+                <h2>{{ character.firstName }} {{ character.lastName }}</h2>
+                <div class="info-row">
+                    <span class="race">{{ character.race }}</span>
+                    <span class="separator"></span>
+                    <span class="role">{{ character.shipRole }}</span>
+                </div>
+                <p class="age">{{ character.age }} years old</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<ng-template #loading>
+    <div class="loader-container">
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</ng-template>

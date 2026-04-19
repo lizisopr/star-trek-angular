@@ -1,0 +1,79 @@
+.more-container {
+    background: #000428;
+    color: white;
+    min-height: 100vh;
+    padding: 60px 10%;
+}
+
+h2 {
+    color: #e67e22;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 80px;
+}
+
+.tech-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(230, 126, 34, 0.3);
+    transition: 0.3s;
+}
+
+.tech-card:hover {
+    background: rgba(230, 126, 34, 0.1);
+    transform: translateY(-5px);
+}
+
+.tech-card h3 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.tech-card p {
+    color: #ccc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.trivia-section {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.trivia-list {
+    list-style: none;
+    padding: 0;
+}
+
+.trivia-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ddd;
+    position: relative;
+    padding-left: 25px;
+}
+
+.trivia-list li::before {
+    content: "📡";
+    position: absolute;
+    left: 0;
+    font-size: 0.8rem;
+}
+
+.trivia-list li:last-child {
+    border-bottom: none;
+}

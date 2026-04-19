@@ -1,0 +1,106 @@
+.main-container {
+    background: #000428;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 10%;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 0;
+    border-bottom: 1px solid rgba(230, 126, 34, 0.2);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #aaa;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.explore-btn {
+    background: transparent;
+    border: 1px solid #e67e22;
+    color: #e67e22;
+    padding: 12px 35px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #e67e22;
+    color: #000;
+}
+
+.starship-showcase {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+    gap: 50px;
+}
+
+.ship-info {
+    flex: 1;
+}
+
+.ship-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.registry {
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.ship-info p {
+    line-height: 1.8;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.specs {
+    display: flex;
+    gap: 30px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.spec-item span {
+    color: #e67e22;
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.ship-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.ship-image img {
+    max-width: 120%;
+    height: auto;
+    mix-blend-mode: screen;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
